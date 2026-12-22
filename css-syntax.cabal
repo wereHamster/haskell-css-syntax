@@ -20,9 +20,7 @@ cabal-version:       >=1.10
 
 source-repository head
   type:     git
-  location: https
-
-://github.com/wereHamster/haskell-css-syntax.git
+  location: https://github.com/wereHamster/haskell-css-syntax.git
 
 
 library
